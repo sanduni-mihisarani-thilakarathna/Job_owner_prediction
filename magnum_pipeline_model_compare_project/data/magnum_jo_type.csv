@@ -1,0 +1,6 @@
+﻿"id","name","jhi_label","jhi_order","is_default","active","system_value","tag"
+"1","Fault Call","Fault Call","0","0","1","1",\N
+"2","Preventive Maintenance","Preventive Maintenance","0","0","1","1",\N
+"3","Miscellaneous Technical","Miscellaneous Technical","0","0","1","1",\N
+"4","Miscellaneous Non-Technical","Miscellaneous Non-Technical","0","0","1","1",\N
+"5","Repair Service","Repair Service","0","0","1","1",\N
